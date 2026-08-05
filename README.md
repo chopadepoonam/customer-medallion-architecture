@@ -77,22 +77,6 @@ Gold Layer
 
 ---
 
-## 📁 Project Structure
-
-```
-Customer-Medallion-Architecture/
-│
-├── adf/
-│   ├── copy_activity_pipeline.json/
-├── notebooks/
-│   ├── cusomer-cleaned-data.ipynb/
-├── data/
-│   ├── Customers.csv/
-└── README.md
-```
-
----
-
 ## ✨ Key Features
 
 - End-to-End Azure Data Pipeline
