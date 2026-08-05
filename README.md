@@ -93,3 +93,6 @@ Gold Layer
 **Poonam Chopade**
 
 Aspiring Azure Data Engineer | Azure Data Factory | Azure Databricks | PySpark | SQL
+- GitHub: https://github.com/chopadepoonam
+- LinkedIn: https://www.linkedin.com/in/poonam-chopade-a6975521a/
+
